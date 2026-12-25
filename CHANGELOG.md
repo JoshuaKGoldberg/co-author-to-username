@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.0](https://github.com/JoshuaKGoldberg/co-author-to-username/compare/0.1.4...0.2.0) (2026-12-25)
+
+### Features
+
+- raise the minimum Node.js version to 22.22.2 ([#840](https://github.com/JoshuaKGoldberg/co-author-to-username/issues/840)) ([76e8e35](https://github.com/JoshuaKGoldberg/co-author-to-username/commit/76e8e3589abed144fc4669581516e0895e5b4d14)), closes [#839](https://github.com/JoshuaKGoldberg/co-author-to-username/issues/839), references [#829](https://github.com/JoshuaKGoldberg/co-author-to-username/issues/829)
+
 ## [0.1.4](https://github.com/JoshuaKGoldberg/co-author-to-username/compare/0.1.3...0.1.4) (2026-11-24)
 
 ### Bug Fixes
